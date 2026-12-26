@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー | ステンドマップ（StainedMap）</title>
+  <style>
+    :root {
+      --bg: #0a0f1d;
+      --card: #131c31;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #38bdf8;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 20px; font-size: 0.9rem; text-decoration: none; }
+    h1 { font-size: 1.7rem; margin: 0 0 8px; }
+    .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.1rem; color: var(--accent); margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">&larr; サポートトップへ戻る</a>
+    <h1>プライバシーポリシー</h1>
+    <p class="updated">最終更新日: 2026年12月26日 / 開発者: satelab / 対象アプリ: ステンドマップ（StainedMap / com.stainedmap.app）</p>
+
+    <section>
+      <h2>1. 取得する情報</h2>
+      <p>ステンドマップ（以下「本アプリ」）は、サービス提供のために以下の情報を取得します。</p>
+      <ul>
+        <li><strong>アカウント認証情報</strong>: Google サインインを通じた Firebase Authentication のユーザー識別子（UID）</li>
+        <li><strong>ユーザー登録情報</strong>: ユーザーが設定した表示名（ユーザー名）および確定した硝子カラーパレット</li>
+        <li><strong>端末モデル名</strong>: Android 端末のメーカー名および機種名（例: Google Pixel 等）。端末の個人設定名やハードウェア固有IDは取得しません。</li>
+        <li><strong>位置情報</strong>: アプリ使用中の現在地（緯度・経度）および方位角。<strong>バックグラウンドでの位置情報取得・追跡は一切行いません。</strong></li>
+        <li><strong>配置データ</strong>: ユーザーが配置したステンドグラスの4隅座標、選択色、表示名、端末モデル名、配置日時</li>
+        <li><strong>通報データ</strong>: ユーザーが他の表示を通報した際の通報理由、対象情報、通報日時</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 利用目的</h2>
+      <ul>
+        <li>現在地の地図上にステンドグラスを配置し、他ユーザーとリアルタイムで共有するため</li>
+        <li>同一アカウントによる複数端末ログイン時に確定カラーパレットおよびクールダウン状態を同期するため</li>
+        <li>不適切な表示の通報対応、不正利用の防止およびアプリ品質向上のため</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 他ユーザーへ公開される情報</h2>
+      <p>本アプリは地図上にアートを共有する性質上、配置されたステンドグラスに関して「表示名（ユーザー名）」「端末モデル名」「配置座標」「色」「配置日」がログイン済みの他ユーザーに表示されます。自宅など個人の特定につながる場所での配置にはご注意ください。</p>
+    </section>
+
+    <section>
+      <h2>4. 外部サービスの利用</h2>
+      <ul>
+        <li><strong>Google Firebase（Firebase Authentication / Cloud Firestore）</strong>: 認証およびデータ同期のために利用します。<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+        <li><strong>OpenStreetMap</strong>: 地図タイルの表示に利用します。<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. データの保持と削除</h2>
+      <p>ユーザーはいつでもアプリ内の「設定 ＞ アカウントとデータを完全に削除」から、アカウント情報および自身が配置したすべてのステンドグラスデータを即時削除できます。詳しい手順および Web からの削除リクエストについては、<a href="./account-deletion.html">アカウントおよびデータの削除ページ</a>をご確認ください。</p>
+    </section>
+
+    <section>
+      <h2>6. 対象年齢</h2>
+      <p>本アプリは13歳以上のユーザーを対象としています。13歳未満の方の個人情報を意図的に収集することはありません。</p>
+    </section>
+
+    <section>
+      <h2>7. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+      <p>開発者連絡先: <strong>&lt;公開前にメールアドレスを記載してください&gt;</strong></p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アカウントおよびデータの削除 | ステンドマップ（StainedMap）</title>
+  <style>
+    :root {
+      --bg: #0a0f1d;
+      --card: #131c31;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #38bdf8;
+      --danger: #f87171;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 20px; font-size: 0.9rem; text-decoration: none; }
+    h1 { font-size: 1.7rem; margin: 0 0 8px; }
+    .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.1rem; color: var(--accent); margin: 0 0 10px; }
+    ol, ul { padding-left: 22px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    .note {
+      border-left: 3px solid var(--danger);
+      padding-left: 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">&larr; サポートトップへ戻る</a>
+    <h1>アカウントおよびデータの削除</h1>
+    <p class="updated">開発者: satelab / 対象アプリ: ステンドマップ（StainedMap / com.stainedmap.app）</p>
+
+    <section>
+      <h2>方法1: アプリ内から即時削除する（推奨）</h2>
+      <ol>
+        <li>ステンドマップのアプリを開きます。</li>
+        <li>メイン地図画面の右上にある <strong>設定アイコン（歯車）</strong> をタップします。</li>
+        <li>メニュー下部の <strong>「アカウントとデータを完全に削除」</strong> を選択します。</li>
+        <li>確認ダイアログで <strong>「完全に削除する」</strong> をタップします（必要に応じて Google アカウントの再認証を行います）。</li>
+      </ol>
+      <p class="note">削除が完了すると、復元はできません。</p>
+    </section>
+
+    <section>
+      <h2>方法2: アプリをアンインストール済みの場合（Webからの削除リクエスト）</h2>
+      <p>アプリを利用できない状態でも、以下の連絡先へメールにてアカウント削除をリクエストできます。</p>
+      <ul>
+        <li>送付先メールアドレス: <strong>&lt;公開前にメールアドレスを記載してください&gt;</strong></li>
+        <li>件名: <code>ステンドマップ アカウント削除リクエスト</code></li>
+        <li>本文に記載いただく情報: 登録に使用した Google アカウントのメールアドレス、および設定していたユーザー名</li>
+      </ul>
+      <p>本人確認のうえ、原則として7営業日以内に対象アカウントと関連データを完全に削除し、完了メールをお送りします。</p>
+    </section>
+
+    <section>
+      <h2>削除されるデータと保持期間</h2>
+      <ul>
+        <li><strong>即時削除されるデータ</strong>: Firebase Authentication のアカウント情報、Firestore のユーザープロフィール（ユーザー名・確定パレット）、これまでに配置したすべてのステンドグラスデータ、端末内のキャッシュデータ</li>
+        <li><strong>保持されるデータ</strong>: 削除処理完了後、個人を特定できるデータは保持しません（不正行為の通報履歴が存在する場合のみ、安全管理のため最小限の記録を最大90日間保持することがあります）。</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
